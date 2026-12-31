@@ -22,12 +22,12 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"ai-lcs.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.28.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"always","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":true,"color":"#6c5ce7","save":"auto"},"mediumzoom":true,"lazyload":true,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.json","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false,"trigger":"auto"}}</script><script src="/js/config.js" defer></script>
 
-    <meta name="description" content="写在最前原文来自大神的github。我只是一个卑鄙的搬运工。以下为原文全文： 文章基于我以前的笔记整理而成，原版笔记是接近三万字的长文。我让 Claude 做了表达上的润色，但保留了原文的所有核心内容。最开始的写作动机是写给自己看的，以前我对相关领域的一些问题感到好奇（例如代理软件是如何工作的），所以自学了这方面的内容。文章对其他读者可能会有少许帮助，所以发布了它。">
+    <meta name="description" content="写在最前原文来自大神的github。我只是一个卑鄙的搬运工。以下为原文全文：">
 <meta property="og:type" content="article">
 <meta property="og:title" content="从0开始搞懂计算机网络：IP、DNS、TLS 到 GFW 与翻墙技术全解析">
 <meta property="og:url" content="https://ai-lcs.github.io/2026/08/21/%E4%BB%8E0%E5%BC%80%E5%A7%8B%E6%90%9E%E6%87%82%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%EF%BC%9AIP%E3%80%81DNS%E3%80%81TLS-%E5%88%B0-GFW-%E4%B8%8E%E7%BF%BB%E5%A2%99%E6%8A%80%E6%9C%AF%E5%85%A8%E8%A7%A3%E6%9E%90/index.html">
 <meta property="og:site_name" content="LCS 的数学与 AI 世界">
-<meta property="og:description" content="写在最前原文来自大神的github。我只是一个卑鄙的搬运工。以下为原文全文： 文章基于我以前的笔记整理而成，原版笔记是接近三万字的长文。我让 Claude 做了表达上的润色，但保留了原文的所有核心内容。最开始的写作动机是写给自己看的，以前我对相关领域的一些问题感到好奇（例如代理软件是如何工作的），所以自学了这方面的内容。文章对其他读者可能会有少许帮助，所以发布了它。">
+<meta property="og:description" content="写在最前原文来自大神的github。我只是一个卑鄙的搬运工。以下为原文全文：">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-08-21T00:58:32.000Z">
 <meta property="article:modified_time" content="2026-08-21T01:03:23.115Z">
@@ -188,7 +188,7 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">42</span>
+          <span class="site-state-item-count">43</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
@@ -308,11 +308,8 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><h2 id="写在最前"><a href="#写在最前" class="headerlink" title="写在最前"></a>写在最前</h2><p>原文来自<a target="_blank" rel="noopener" href="https://github.com/High-Logic/Introduction-to-Computer-Networks">大神的github</a>。我只是一个卑鄙的搬运工。以下为原文全文：</p>
-<p>文章基于我以前的笔记整理而成，原版笔记是接近三万字的长文。我让 Claude 做了表达上的润色，但保留了原文的所有核心内容。<br>最开始的写作动机是写给自己看的，以前我对相关领域的一些问题感到好奇（例如代理软件是如何工作的），所以自学了这方面的内容。文章对其他读者可能会有少许帮助，所以发布了它。</p>
-<span id="more"></span>
-
-<p>希望从“第一性原理”出发，让不熟悉计算机网络的读者，能够快速入门这个领域，了解相关的概念与常识。<br>需要注意的是，本文章仅仅讨论技术原理，不会手把手教读者实操方法，还清谅解！</p>
+    <div class="post-body" itemprop="articleBody"><h2 id="写在最前"><a href="#写在最前" class="headerlink" title="写在最前"></a>写在最前</h2><p>原文来自<a target="_blank" rel="noopener" href="https://github.com/High-Logic/Introduction-to-Computer-Networks">大神的github</a>。我只是一个卑鄙的搬运工。以下为原文全文：</p><span id="more"></span>
+<p>文章基于我以前的笔记整理而成，原版笔记是接近三万字的长文。我让 Claude 做了表达上的润色，但保留了原文的所有核心内容。<br>最开始的写作动机是写给自己看的，以前我对相关领域的一些问题感到好奇（例如代理软件是如何工作的），所以自学了这方面的内容。文章对其他读者可能会有少许帮助，所以发布了它。<br>希望从“第一性原理”出发，让不熟悉计算机网络的读者，能够快速入门这个领域，了解相关的概念与常识。<br>需要注意的是，本文章仅仅讨论技术原理，不会手把手教读者实操方法，还清谅解！</p>
 <h2 id="引言"><a href="#引言" class="headerlink" title="引言"></a>引言</h2><p>当你在浏览器里输入 <code>https://github.com</code> 并按下回车，到网页真正显示出来之间，其实发生了非常多层的”接力”：设备要先找到彼此、要确认对方身份、要保证内容不被偷看、还要把域名翻译成地址……这篇文章会把这整个过程拆开，一层一层地讲清楚，最后甚至会讲到”翻墙”技术是如何在这套体系的缝隙里”见缝插针”的。</p>
 <p>阅读建议：文章是按照”地基先打好，再往上盖楼”的顺序写的，前面出现的概念，后面会反复用到。如果读到某个地方觉得一个词很陌生，往前翻一翻，多半在前面某一节已经解释过了；如果确实是一个要放到后面才方便讲的概念，我会在当下明确提示”这个我们后面会讲”。建议按顺序读完，而不是挑着看。</p>
 <p><strong>目录</strong></p>
@@ -941,8 +938,8 @@
     <div class="footer-inner">
 
   <div class="copyright">
-    &copy; 
-    <span itemprop="copyrightYear">2026</span>
+    &copy; 2026 – 
+    <span itemprop="copyrightYear">2027</span>
     <span class="with-love">
       <i class="fa fa-heart"></i>
     </span>
@@ -954,14 +951,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>站点总字数：</span>
-    <span title="站点总字数">99k</span>
+    <span title="站点总字数">101k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>站点阅读时长 &asymp;</span>
-    <span title="站点阅读时长">6:02</span>
+    <span title="站点阅读时长">6:06</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
